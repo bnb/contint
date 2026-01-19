@@ -54,7 +54,7 @@ async function cropWithFfmpeg(file, device, size) {
 		const command = `${ffmpegPath} ${ffmpegArgs.join(" ")}`;
 		// console.log(command)
 
-		const ffmpeg = exec(
+		exec(
 			command,
 			{ encoding: "UTF-8" },
 			(error, stdout, stderr) => {

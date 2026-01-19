@@ -1,5 +1,5 @@
 const { readdir } = require("node:fs/promises");
-const { cwd } = require("process");
+const { cwd } = require("node:process");
 
 async function buildArrayOfFilesInCurrentDirectory() {
 	const extensions = ["mp4", "mov", "avi", "wmv", "mkv", "webm"];
@@ -11,6 +11,7 @@ async function buildArrayOfFilesInCurrentDirectory() {
 				return true;
 			}
 		}
+		return false;
 	});
 
 	return filteredFiles;

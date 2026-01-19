@@ -1,8 +1,5 @@
 #!/usr/bin/env node
 
-// node imports
-const { createHash } = require("node:crypto");
-
 const getSoundCloudDimensionsFromDevice = require("./src/getSoundCloudDimensionsFromDevice");
 const buildArrayOfFilesInCurrentDirectory = require("./src/buildArrayOfFilesInCurrentDirectory");
 const cropWithFfmpeg = require("./src/cropWithFfmpeg");
